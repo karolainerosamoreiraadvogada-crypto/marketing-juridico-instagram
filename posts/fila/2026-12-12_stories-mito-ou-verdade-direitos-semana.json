@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-12_stories-mito-ou-verdade-direitos-semana",
+  "data_publicacao": "2026-12-12",
+  "formato": "stories",
+  "tipo": "mito_verdade",
+  "area": "Mix da Semana",
+  "titulo": "Mito ou Verdade: direitos que mais geram dúvidas",
+  "quadros": [
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "destaque": "Mito!",
+      "titulo": "A pensão alimentícia acaba automaticamente aos 18 anos?",
+      "texto": "Pela Súmula 358 do STJ, a exoneração depende de decisão judicial após ouvir o filho. Parar de pagar por conta própria gera dívida.",
+      "rodape": "Tema de segunda-feira no feed",
+      "tema": "dark"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "destaque": "Verdade!",
+      "titulo": "A empresa tem até 10 dias para pagar a rescisão?",
+      "texto": "O art. 477, § 6º, da CLT fixa prazo único de 10 dias corridos após o término do contrato para pagar as verbas e entregar as guias.",
+      "rodape": "Tema de quarta-feira no feed",
+      "tema": "cream"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "destaque": "Mito!",
+      "titulo": "O banco nunca responde por fraudes na conta?",
+      "texto": "Pela Súmula 479 do STJ, instituições financeiras respondem objetivamente por falhas de segurança internas em operações bancárias.",
+      "rodape": "Tema de sexta-feira no feed",
+      "tema": "burgundy"
+    },
+    {
+      "etiqueta": "RESUMO DA SEMANA",
+      "destaque": "",
+      "titulo": "Qual desses assuntos ainda gera dúvida para você?",
+      "texto": "Confira os carrosséis completos desta semana no feed e deixe sua pergunta geral nos comentários.",
+      "rodape": "Visite @karolainemoreira.adv",
+      "tema": "dark"
+    }
+  ],
+  "fontes": [
+    "Súmula 358/STJ",
+    "CLT, art. 477, § 6º",
+    "Súmula 479/STJ"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-12_stories-mito-ou-verdade-direitos-semana_01.jpg",
+    "posts/imagens/2026-12-12_stories-mito-ou-verdade-direitos-semana_02.jpg",
+    "posts/imagens/2026-12-12_stories-mito-ou-verdade-direitos-semana_03.jpg",
+    "posts/imagens/2026-12-12_stories-mito-ou-verdade-direitos-semana_04.jpg"
+  ],
+  "revisao": {
+    "aprovado_pelo_revisor": true,
+    "rodadas": 1,
+    "etapas": [
+      {
+        "etapa": "Ética OAB: vedações",
+        "ok": true,
+        "obs": "Zero alertas no filtro compliance.py."
+      },
+      {
+        "etapa": "Ética OAB: tom",
+        "ok": true,
+        "obs": "Tom estritamente informativo e educativo."
+      },
+      {
+        "etapa": "Exatidão jurídica",
+        "ok": true,
+        "obs": "Fontes verificadas em textos legais e súmulas oficiais."
+      },
+      {
+        "etapa": "Acabamento visual",
+        "ok": true,
+        "obs": "Todas as telas renderizadas e inspecionadas."
+      }
+    ],
+    "alertas_oab": []
+  }
+}

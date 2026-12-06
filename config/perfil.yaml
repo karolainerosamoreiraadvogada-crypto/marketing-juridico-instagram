@@ -25,8 +25,9 @@ areas:
   - nome: "Direito Bancário e Consignados"
     peso: 10
     temas_exemplo: ["fraude do empréstimo consignado não contratado", "descontos indevidos de cartão RMC e RCC",
-                    "juros abusivos em financiamentos", "ação de superendividamento (Lei 14.181/2021)",
-                    "devolução em dobro do indébito (Tema 929 STF e EAREsp 676.608)", "golpe do falso intermediário bancário"]
+                    "juros abusivos em financiamentos", "golpe do PIX e responsabilidade bancária (Súmula 479/STJ)",
+                    "devolução em dobro do indébito (Tema 929 STF e EAREsp 676.608)", "golpe do falso intermediário bancário",
+                    "venda casada de seguro prestamista (Tema 972/STJ)"]
   - nome: "Direito Previdenciário (INSS)"
     peso: 6
     temas_exemplo: ["regras de transição da EC 103/2019", "planejamento previdenciário e descarte de contribuições",
@@ -34,13 +35,18 @@ areas:
                     "tempo especial e conversão (Tema 1.090/STJ)", "revisão de benefícios e decadência"]
   - nome: "Regularização Imobiliária"
     peso: 4
-    temas_exemplo: ["usucapião extrajudicial em cartório", "contrato de gaveta x escritura x registro",
-                    "adjudicação compulsória extrajudicial", "imóvel de herança e inventário",
-                    "regularização fundiária urbana (REURB)", "ITBI e transmissão imobiliária"]
+    temas_exemplo: ["usucapião extrajudicial em cartório", "imóvel de herança e inventário",
+                    "adjudicação compulsória extrajudicial", "regularização fundiária urbana (REURB)",
+                    "ITBI e transmissão imobiliária"]
   - nome: "Direito do Consumidor e Contratos"
     peso: 3
     temas_exemplo: ["negativação indevida e dano moral in re ipsa", "cobranças abusivas de tarifas bancárias",
                     "cláusulas contratuais leoninas", "cancelamento de serviços essenciais"]
+
+# Temas expressamente vetados pela Dra. Karolaine em 05/12/2026 (NUNCA sugerir)
+temas_excluidos:
+  - "contrato de gaveta"
+  - "superendividamento"
 
 # Formatos do feed
 formatos:

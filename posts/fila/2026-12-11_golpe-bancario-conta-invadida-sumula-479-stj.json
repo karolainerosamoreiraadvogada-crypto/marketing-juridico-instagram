@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj",
+  "data_publicacao": "2026-12-11",
+  "formato": "carrossel",
+  "area": "Direito Bancário e Consignados",
+  "titulo": "Golpe na conta: quando o banco responde?",
+  "subtitulo": "Entenda a Súmula 479 do STJ, o fortuito interno e os passos imediatos",
+  "foto_busca": "champagne gold security shield dark smartphone",
+  "slides": [
+    {
+      "titulo": "O que diz a Súmula 479/STJ?",
+      "texto": "Bancos respondem objetivamente por danos gerados por fortuito interno em fraudes de terceiros."
+    },
+    {
+      "titulo": "Exemplos comuns de fortuito interno",
+      "texto": "Invasão de aplicativo, conta falsa aberta em seu nome e operações atípicas sem bloqueio."
+    },
+    {
+      "titulo": "Quando o banco alega culpa exclusiva?",
+      "texto": "Pelo art. 14, § 3º, II, do CDC, o cuidado do cliente com senhas e códigos também é avaliado."
+    },
+    {
+      "titulo": "4 passos ao notar fraude bancária",
+      "texto": "Contestar nos canais oficiais, acionar o MED no PIX, fazer Boletim de Ocorrência e guardar provas."
+    }
+  ],
+  "chamada_final": "Qual tipo de golpe bancário você mais recebe por mensagem hoje?",
+  "legenda": "Com o aumento das transações digitais no fim do ano, golpes envolvendo invasão de aplicativos, contas falsas e transferências não reconhecidas tornaram-se ainda mais frequentes.\n\nA Súmula 479 do STJ estabelece que as instituições financeiras respondem objetivamente pelos danos gerados por fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações bancárias.\n\nIsso significa que falhas nos sistemas de segurança e ausência de bloqueio diante de operações incompatíveis com o perfil do cliente fazem parte do risco da atividade do banco. A instituição só afasta esse dever se provar culpa exclusiva do consumidor, nos termos do art. 14, § 3º, II, do Código de Defesa do Consumidor.\n\nAo notar movimentação estranha, conteste imediatamente nos canais oficiais, solicite o Mecanismo Especial de Devolução (MED) em caso de PIX, registre Boletim de Ocorrência e guarde todos os protocolos e extratos.\n\nQual tentativa de golpe você mais vê circular hoje? Conte nos comentários.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#golpebancario",
+    "#sumula479stj",
+    "#direitobancario",
+    "#direitodoconsumidor",
+    "#cornelioprocopio",
+    "#advocacia"
+  ],
+  "fontes": [
+    "Súmula 479 do STJ",
+    "Código de Defesa do Consumidor (Lei 8.078/1990), art. 14, § 3º, II"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj_01.jpg",
+    "posts/imagens/2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj_02.jpg",
+    "posts/imagens/2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj_03.jpg",
+    "posts/imagens/2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj_04.jpg",
+    "posts/imagens/2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj_05.jpg",
+    "posts/imagens/2026-12-11_golpe-bancario-conta-invadida-sumula-479-stj_06.jpg"
+  ],
+  "revisao": {
+    "aprovado_pelo_revisor": true,
+    "rodadas": 1,
+    "etapas": [
+      {
+        "etapa": "Ética OAB: vedações",
+        "ok": true,
+        "obs": "Zero alertas no filtro compliance.py."
+      },
+      {
+        "etapa": "Ética OAB: tom",
+        "ok": true,
+        "obs": "Tom estritamente informativo e educativo."
+      },
+      {
+        "etapa": "Exatidão jurídica",
+        "ok": true,
+        "obs": "Fontes verificadas em textos legais e súmulas oficiais."
+      },
+      {
+        "etapa": "Acabamento visual",
+        "ok": true,
+        "obs": "Todas as telas renderizadas e inspecionadas."
+      }
+    ],
+    "alertas_oab": []
+  }
+}

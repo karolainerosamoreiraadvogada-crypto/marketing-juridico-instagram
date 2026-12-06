@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-08_dia-da-justica-direitos-cidadao",
+  "data_publicacao": "2026-12-08",
+  "formato": "carrossel",
+  "area": "Institucional e Direitos do Cidadão",
+  "titulo": "Dia da Justiça: prevenir é proteger direitos",
+  "subtitulo": "O significado do 8 de dezembro e o papel da Justiça no dia a dia",
+  "foto_busca": "minimalist gold justice scale burgundy law book",
+  "slides": [
+    {
+      "titulo": "Por que celebramos 8 de dezembro?",
+      "texto": "Data instituída pelo Decreto-Lei 8.292/1945 e prevista no art. 5º da Lei 1.408/1951 como feriado forense."
+    },
+    {
+      "titulo": "O papel da advocacia na Justiça",
+      "texto": "O art. 133 da Constituição Federal estabelece que o advogado é indispensável à administração da Justiça."
+    },
+    {
+      "titulo": "Onde a Justiça protege seu dia?",
+      "texto": "Do salário e aposentadoria à proteção do consumidor, pensão familiar e segurança nas contas bancárias."
+    },
+    {
+      "titulo": "Informação clara evita conflitos maiores",
+      "texto": "Conhecer regras e guardar documentos antes de assinar contratos ajuda a prevenir abusos e perdas."
+    }
+  ],
+  "chamada_final": "Qual direito do dia a dia merece ser mais conhecido hoje?",
+  "legenda": "Hoje, 8 de dezembro, celebra-se o Dia da Justiça no Brasil, data instituída pelo Decreto-Lei 8.292/1945 e prevista no art. 5º da Lei 1.408/1951.\n\nMais do que marcar o feriado forense em que não há expediente nos fóruns, a data convida à reflexão sobre o valor de conhecer os próprios direitos. Quando o cidadão entende as regras básicas da lei, consegue prevenir abusos antes mesmo que um conflito chegue aos tribunais.\n\nPelo art. 133 da Constituição Federal, a advocacia é indispensável à administração da Justiça, atuando na defesa técnica e no equilíbrio das relações familiares, trabalhistas, previdenciárias e de consumo.\n\nQual direito do dia a dia você acredita que mais pessoas deveriam conhecer? Compartilhe nos comentários.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#diadajustica",
+    "#8dedezembro",
+    "#direitosdocidadao",
+    "#advocacia",
+    "#cornelioprocopio",
+    "#parana"
+  ],
+  "fontes": [
+    "Decreto-Lei 8.292/1945",
+    "Lei 1.408/1951, art. 5º",
+    "Constituição Federal, art. 133"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-08_dia-da-justica-direitos-cidadao_01.jpg",
+    "posts/imagens/2026-12-08_dia-da-justica-direitos-cidadao_02.jpg",
+    "posts/imagens/2026-12-08_dia-da-justica-direitos-cidadao_03.jpg",
+    "posts/imagens/2026-12-08_dia-da-justica-direitos-cidadao_04.jpg",
+    "posts/imagens/2026-12-08_dia-da-justica-direitos-cidadao_05.jpg",
+    "posts/imagens/2026-12-08_dia-da-justica-direitos-cidadao_06.jpg"
+  ],
+  "revisao": {
+    "aprovado_pelo_revisor": true,
+    "rodadas": 1,
+    "etapas": [
+      {
+        "etapa": "Ética OAB: vedações",
+        "ok": true,
+        "obs": "Zero alertas no filtro compliance.py."
+      },
+      {
+        "etapa": "Ética OAB: tom",
+        "ok": true,
+        "obs": "Tom estritamente informativo e educativo."
+      },
+      {
+        "etapa": "Exatidão jurídica",
+        "ok": true,
+        "obs": "Fontes verificadas em textos legais e súmulas oficiais."
+      },
+      {
+        "etapa": "Acabamento visual",
+        "ok": true,
+        "obs": "Todas as telas renderizadas e inspecionadas."
+      }
+    ],
+    "alertas_oab": []
+  }
+}
