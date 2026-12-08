@@ -1,6 +1,6 @@
 ---
 id: "2026-12-07_pensao-alimenticia-valor-e-prazo"
-data: "2026-12-07"
+data: "2026-12-10"
 area: "Direito de Família"
 tema: "Pensão Alimentícia: Valor Real, Súmula 358/STJ e Execução"
 formato: "carrossel"
