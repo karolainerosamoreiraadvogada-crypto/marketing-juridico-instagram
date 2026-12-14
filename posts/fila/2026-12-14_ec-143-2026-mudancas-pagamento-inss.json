@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-14_ec-143-2026-mudancas-pagamento-inss",
+  "data_publicacao": "2026-12-14",
+  "formato": "carrossel",
+  "area": "Direito Previdenciário (INSS)",
+  "titulo": "EC 143/2026: o que muda no INSS?",
+  "subtitulo": "Entenda sem complicação o que muda nos pedidos, perícias e atrasados",
+  "foto_busca": "burgundy leather dossier gold pocket watch",
+  "slides": [
+    {
+      "titulo": "O que muda na prática?",
+      "texto": "Não muda idade nem tempo, mas altera início do pagamento, perícia e BPC."
+    },
+    {
+      "titulo": "O dinheiro conta do pedido",
+      "texto": "Pelo § 21 do art. 195, o pagamento passa a valer a partir do protocolo no INSS."
+    },
+    {
+      "titulo": "Mais rigor na análise",
+      "texto": "Perícia segue critério do INSS e documento novo na Justiça pausa a ação por até 60 dias."
+    },
+    {
+      "titulo": "3 cuidados essenciais",
+      "texto": "Leve tudo já no INSS, protocole sem demora e guarde o comprovante."
+    }
+  ],
+  "chamada_final": "Você já sabia dessas mudanças no pagamento do INSS?",
+  "legenda": "Promulgada em 11 de dezembro de 2026, a Emenda Constitucional 143/2026 trouxe mudanças diretas para quem pede ou recebe benefícios do INSS e do BPC.\n\nEm resumo simples: ela não mudou a idade nem o tempo para se aposentar, mas alterou regras importantes sobre o pagamento. Pelo novo § 21 do art. 195 da Constituição, o início do pagamento passa a acompanhar a data em que o pedido foi feito no INSS, restringindo atrasados anteriores ao requerimento.\n\nAlém disso, se você levar um documento novo só na Justiça sem ter entregue antes ao INSS, o processo para por até 60 dias para reanálise (§ 24). As perícias judiciais também passam a seguir os mesmos critérios técnicos do INSS, e a OAB já acionou o STF questionando trechos da emenda.\n\nQual ponto da EC 143/2026 mais chamou sua atenção? Conte nos comentários.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#ec143",
+    "#inss",
+    "#direitoprevidenciario",
+    "#bpc",
+    "#cornelioprocopio",
+    "#advocacia"
+  ],
+  "fontes": [
+    "Emenda Constitucional 143/2026 (promulgada em 11/12/2026)",
+    "Constituição Federal, art. 195, §§ 20 a 24"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-14_ec-143-2026-mudancas-pagamento-inss_01.jpg",
+    "posts/imagens/2026-12-14_ec-143-2026-mudancas-pagamento-inss_02.jpg",
+    "posts/imagens/2026-12-14_ec-143-2026-mudancas-pagamento-inss_03.jpg",
+    "posts/imagens/2026-12-14_ec-143-2026-mudancas-pagamento-inss_04.jpg",
+    "posts/imagens/2026-12-14_ec-143-2026-mudancas-pagamento-inss_05.jpg",
+    "posts/imagens/2026-12-14_ec-143-2026-mudancas-pagamento-inss_06.jpg"
+  ]
+}

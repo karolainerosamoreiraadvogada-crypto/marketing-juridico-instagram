@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-19_stories-mito-ou-verdade-ec143-inventario-13",
+  "data_publicacao": "2026-12-19",
+  "formato": "stories",
+  "tipo": "mito_verdade",
+  "area": "Mix da Semana",
+  "titulo": "Mito ou Verdade: INSS, inventário e 13º",
+  "quadros": [
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2715; MITO",
+      "titulo": "A EC 143/2026 mudou a idade mínima do INSS?",
+      "texto": "Idade e tempo não mudaram. Mudou o início do pagamento, a perícia e as regras de prova.",
+      "rodape": "Tema de segunda no feed &rarr;",
+      "tema": "dark"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Passar de 60 dias no inventário gera multa?",
+      "texto": "O art. 611 do CPC fixa 2 meses do óbito. Atrasar gera multa estadual no ITCMD.",
+      "rodape": "Tema de quarta no feed &rarr;",
+      "tema": "cream"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2715; MITO",
+      "titulo": "O INSS é cobrado duas vezes no 13º?",
+      "texto": "A 1ª parcela vem limpa. O INSS e o IRRF incidem de uma vez na 2ª parcela.",
+      "rodape": "Tema de sexta no feed &rarr;",
+      "tema": "burgundy"
+    },
+    {
+      "etiqueta": "RESUMO DA SEMANA",
+      "badge_tipo": "",
+      "titulo": "Qual tema desta semana você quer ver mais aqui?",
+      "texto": "Confira os 3 guias visuais no feed e deixe sua pergunta geral nos comentários.",
+      "rodape": "Visite @karolainemoreira.adv",
+      "tema": "dark"
+    }
+  ],
+  "fontes": [
+    "EC 143/2026 (art. 195, CF)",
+    "CPC, arts. 610 e 611",
+    "Lei 4.749/1965, art. 1º"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-19_stories-mito-ou-verdade-ec143-inventario-13_01.jpg",
+    "posts/imagens/2026-12-19_stories-mito-ou-verdade-ec143-inventario-13_02.jpg",
+    "posts/imagens/2026-12-19_stories-mito-ou-verdade-ec143-inventario-13_03.jpg",
+    "posts/imagens/2026-12-19_stories-mito-ou-verdade-ec143-inventario-13_04.jpg"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-16_inventario-imovel-heranca-prazo-60-dias",
+  "data_publicacao": "2026-12-16",
+  "formato": "carrossel",
+  "area": "Regularização Imobiliária",
+  "titulo": "Imóvel de herança: cartório e prazo",
+  "subtitulo": "Como funciona o inventário e como evitar multa após 60 dias",
+  "foto_busca": "burgundy house sculpture champagne key registry book",
+  "slides": [
+    {
+      "titulo": "Cartório ou Justiça?",
+      "texto": "Com consenso e advogado, o cartório resolve mais rápido; Res. CNJ 571/2024 ampliou hipóteses."
+    },
+    {
+      "titulo": "Atenção ao prazo de 60 dias",
+      "texto": "Pelo art. 611 do CPC, o prazo de abertura é de 2 meses do óbito."
+    },
+    {
+      "titulo": "Por que regularizar o imóvel?",
+      "texto": "Sem registro do inventário, o bem fica travado para venda e financiamento."
+    },
+    {
+      "titulo": "4 documentos iniciais para o inventário",
+      "texto": "Óbito, documentos pessoais, casamento e matrícula atualizada."
+    }
+  ],
+  "chamada_final": "Você sabe quando o inventário pode ir direto para o cartório?",
+  "legenda": "Quando alguém da família falece deixando um imóvel, muitas pessoas adiam o inventário por achar que o processo sempre é lento ou complicado. Mas deixar o bem sem regularização pode travar vendas, bloqueios de contas e aumentar custos com impostos.\n\nPelo art. 610 do CPC, quando há consenso entre os herdeiros e acompanhamento obrigatório de advogado, o inventário pode ser feito por escritura pública em cartório, o que costuma dar muito mais agilidade. Com a Resolução CNJ 571/2024, até casos com menores ou testamento passaram a contar com caminhos extrajudiciais mediante os requisitos legais.\n\nFique atento ao prazo do art. 611 do CPC: o inventário deve ser aberto em até 2 meses (60 dias) após o óbito para evitar multa estadual sobre o ITCMD.\n\nVocê já tinha ouvido falar desse prazo de 60 dias? Conte nos comentários.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#inventario",
+    "#imoveldeheranca",
+    "#regularizacaoimobiliaria",
+    "#cartorio",
+    "#cornelioprocopio",
+    "#advocacia"
+  ],
+  "fontes": [
+    "CPC, arts. 610 e 611",
+    "Resolução CNJ 571/2024"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-16_inventario-imovel-heranca-prazo-60-dias_01.jpg",
+    "posts/imagens/2026-12-16_inventario-imovel-heranca-prazo-60-dias_02.jpg",
+    "posts/imagens/2026-12-16_inventario-imovel-heranca-prazo-60-dias_03.jpg",
+    "posts/imagens/2026-12-16_inventario-imovel-heranca-prazo-60-dias_04.jpg",
+    "posts/imagens/2026-12-16_inventario-imovel-heranca-prazo-60-dias_05.jpg",
+    "posts/imagens/2026-12-16_inventario-imovel-heranca-prazo-60-dias_06.jpg"
+  ]
+}

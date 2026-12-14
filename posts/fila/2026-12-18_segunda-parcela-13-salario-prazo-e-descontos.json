@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-18_segunda-parcela-13-salario-prazo-e-descontos",
+  "data_publicacao": "2026-12-18",
+  "formato": "carrossel",
+  "area": "Direito do Trabalho",
+  "titulo": "2ª parcela do 13º: prazo e descontos",
+  "subtitulo": "Entenda por que o valor vem menor que a 1ª parcela e confira seu holerite",
+  "foto_busca": "minimalist burgundy desk calendar champagne coins",
+  "slides": [
+    {
+      "titulo": "Prazo legal para a 2ª parcela",
+      "texto": "A Lei 4.749/1965 fixa limite até 20/12; em 2026 antecipa para sexta 18/12."
+    },
+    {
+      "titulo": "Por que o valor vem menor?",
+      "texto": "Na 1ª parcela não há descontos; na 2ª incidem INSS e IRRF sobre o total."
+    },
+    {
+      "titulo": "Descontos permitidos por lei",
+      "texto": "INSS, IRRF, pensão alimentícia fixada e redução por faltas injustificadas."
+    },
+    {
+      "titulo": "4 passos para conferir seu holerite",
+      "texto": "Conte os meses, some médias, subtraia descontos e salve o comprovante."
+    }
+  ],
+  "chamada_final": "O seu 13º salário deste ano veio com os cálculos corretos?",
+  "legenda": "Muita gente abre o aplicativo do banco nesta sexta-feira e toma um susto: por que a 2ª parcela do 13º salário veio menor do que a 1ª parcela paga em novembro?\n\nPela Lei 4.749/1965 (art. 1º), o empregador tem até 20 de dezembro para quitar o 13º salário, abatendo o adiantamento já pago. Como 20/12/2026 cai em um domingo, sem expediente bancário, o pagamento deve ser antecipado para o dia útil anterior (sexta, 18/12).\n\nA diferença de valor acontece porque a 1ª parcela corresponde à metade do salário sem descontos. Já na 2ª parcela, são aplicados de uma só vez os descontos de INSS e Imposto de Renda calculados sobre o valor bruto total do 13º.\n\nVocê já conferiu o holerite do seu 13º salário? Conte nos comentários se tinha notado essa diferença.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#decimoterceiro",
+    "#13salario",
+    "#direitodotrabalho",
+    "#clt",
+    "#cornelioprocopio",
+    "#advocacia"
+  ],
+  "fontes": [
+    "Lei 4.749/1965, art. 1º",
+    "Lei 4.090/1962"
+  ],
+  "imagens": [
+    "posts/imagens/2026-12-18_segunda-parcela-13-salario-prazo-e-descontos_01.jpg",
+    "posts/imagens/2026-12-18_segunda-parcela-13-salario-prazo-e-descontos_02.jpg",
+    "posts/imagens/2026-12-18_segunda-parcela-13-salario-prazo-e-descontos_03.jpg",
+    "posts/imagens/2026-12-18_segunda-parcela-13-salario-prazo-e-descontos_04.jpg",
+    "posts/imagens/2026-12-18_segunda-parcela-13-salario-prazo-e-descontos_05.jpg",
+    "posts/imagens/2026-12-18_segunda-parcela-13-salario-prazo-e-descontos_06.jpg"
+  ]
+}
