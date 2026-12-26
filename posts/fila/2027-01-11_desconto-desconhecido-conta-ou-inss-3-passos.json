@@ -1,0 +1,47 @@
+{
+  "id": "2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos",
+  "data_publicacao": "2027-01-11",
+  "formato": "carrossel",
+  "area": "Direito Bancário e Consignados",
+  "titulo": "Desconto desconhecido no INSS ou conta",
+  "subtitulo": "Como conferir o extrato em 3 passos simples e preservar provas",
+  "slides": [
+    {
+      "titulo": "Onde conferir o desconto?",
+      "texto": "No aplicativo Meu INSS (extrato de empréstimos) e no extrato detalhado da conta."
+    },
+    {
+      "titulo": "Descontos mais comuns",
+      "texto": "Tarifas de pacote não pedido, seguros embutidos, associações e RMC/RCC."
+    },
+    {
+      "titulo": "O que fazer em 3 passos?",
+      "texto": "Salve o extrato, registre reclamação formal e guarde todos os protocolos."
+    },
+    {
+      "titulo": "Quando há devolução em dobro?",
+      "texto": "Cobrança indevida sem engano justificável pode gerar repetição em dobro (art. 42, CDC)."
+    }
+  ],
+  "chamada_final": "Você já conferiu o seu extrato do INSS este ano?",
+  "legenda": "Pequenos descontos mensais no benefício do INSS ou na conta corrente costumam passar despercebidos por meses, mas somados representam um prejuízo grande no orçamento da família.\n\nVale tirar cinco minutos no início do ano para conferir o extrato de empréstimos consignados no Meu INSS (HISCON) e o extrato detalhado do banco. Fique atento a seguros não contratados, mensalidades associativas, tarifas de pacote e cartões consignados.\n\nSe identificar algo desconhecido, salve os extratos, registre o pedido de esclarecimento e cancelamento por escrito e guarde o número do protocolo. O art. 42, parágrafo único, do CDC prevê a devolução em dobro em casos de cobrança indevida sem engano justificável.\n\nVocê costuma conferir seu extrato todo mês? Conte nos comentários.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#direitobancario",
+    "#consignado",
+    "#inss",
+    "#descontoindevido",
+    "#cornelioprocopio"
+  ],
+  "fontes": [
+    "CDC, art. 42, parágrafo único",
+    "Súmula 479/STJ"
+  ],
+  "imagens": [
+    "posts/imagens/2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos_01.jpg",
+    "posts/imagens/2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos_02.jpg",
+    "posts/imagens/2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos_03.jpg",
+    "posts/imagens/2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos_04.jpg",
+    "posts/imagens/2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos_05.jpg",
+    "posts/imagens/2027-01-11_desconto-desconhecido-conta-ou-inss-3-passos_06.jpg"
+  ]
+}

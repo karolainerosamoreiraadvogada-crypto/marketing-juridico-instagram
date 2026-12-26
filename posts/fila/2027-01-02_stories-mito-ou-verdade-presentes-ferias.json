@@ -1,0 +1,52 @@
+{
+  "id": "2027-01-02_stories-mito-ou-verdade-presentes-ferias",
+  "data_publicacao": "2027-01-02",
+  "formato": "stories",
+  "tipo": "mito_verdade",
+  "area": "Direito do Consumidor",
+  "titulo": "Mito ou Verdade: presentes e compras",
+  "quadros": [
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2715; MITO",
+      "titulo": "Loja física é obrigada a trocar presente por tamanho?",
+      "texto": "Só há obrigação em caso de defeito (art. 18, CDC). Troca por gosto depende da política da loja.",
+      "rodape": "Direito do Consumidor &bull; Recesso",
+      "tema": "dark"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Compra online tem 7 dias para desistir?",
+      "texto": "O art. 49 do CDC permite arrependimento em até 7 dias corridos após o recebimento.",
+      "rodape": "Vale para internet e telefone",
+      "tema": "cream"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Voo atrasado 2h dá direito a alimentação?",
+      "texto": "Pela norma da ANAC, a partir de 2h de espera a companhia deve oferecer alimentação adequada.",
+      "rodape": "Tema de segunda no feed &rarr;",
+      "tema": "burgundy"
+    },
+    {
+      "etiqueta": "RECESSO DO ESCRITÓRIO",
+      "badge_tipo": "",
+      "titulo": "Começou 2027 com alguma dúvida geral?",
+      "texto": "Seguimos com conteúdo informativo aqui no perfil. Atendimento presencial retorna em 21/01.",
+      "rodape": "Visite @karolainemoreira.adv",
+      "tema": "dark"
+    }
+  ],
+  "fontes": [
+    "CDC, arts. 18 e 49",
+    "Resolução ANAC 400/2016"
+  ],
+  "imagens": [
+    "posts/imagens/2027-01-02_stories-mito-ou-verdade-presentes-ferias_01.jpg",
+    "posts/imagens/2027-01-02_stories-mito-ou-verdade-presentes-ferias_02.jpg",
+    "posts/imagens/2027-01-02_stories-mito-ou-verdade-presentes-ferias_03.jpg",
+    "posts/imagens/2027-01-02_stories-mito-ou-verdade-presentes-ferias_04.jpg"
+  ]
+}

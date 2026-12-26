@@ -1,0 +1,53 @@
+{
+  "id": "2027-01-09_stories-mito-ou-verdade-voo-inss-documentos",
+  "data_publicacao": "2027-01-09",
+  "formato": "stories",
+  "tipo": "mito_verdade",
+  "area": "Mix da Semana",
+  "titulo": "Mito ou Verdade: voos, INSS e papéis",
+  "quadros": [
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Atraso de 4h em voo permite escolher reembolso?",
+      "texto": "Sim: acima de 4h ou cancelamento, o passageiro escolhe reacomodação, reembolso integral ou outro meio.",
+      "rodape": "Resumo de segunda no feed &rarr;",
+      "tema": "dark"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2715; MITO",
+      "titulo": "Quem ganha acima do mínimo sobe 7,53% no INSS?",
+      "texto": "Não. R$ 1.743,00 vale para o piso. Acima do mínimo o reajuste segue o INPC.",
+      "rodape": "Decreto 13.219 &bull; 2027",
+      "tema": "cream"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Foto de recibo que apaga ajuda na defesa?",
+      "texto": "Sim. Notas térmicas desbotam; salvar versão digital por ano facilita comprovar o pagamento.",
+      "rodape": "Checklist de sexta no feed &rarr;",
+      "tema": "burgundy"
+    },
+    {
+      "etiqueta": "SEMANA QUE VEM",
+      "badge_tipo": "",
+      "titulo": "Qual tema você quer ver primeiro na volta?",
+      "texto": "Na próxima semana falaremos de cobranças indevidas no INSS e reajuste de aluguel.",
+      "rodape": "Visite @karolainemoreira.adv",
+      "tema": "dark"
+    }
+  ],
+  "fontes": [
+    "Resolução ANAC 400/2016",
+    "Decreto 13.219/2026",
+    "CC, art. 206, § 5º"
+  ],
+  "imagens": [
+    "posts/imagens/2027-01-09_stories-mito-ou-verdade-voo-inss-documentos_01.jpg",
+    "posts/imagens/2027-01-09_stories-mito-ou-verdade-voo-inss-documentos_02.jpg",
+    "posts/imagens/2027-01-09_stories-mito-ou-verdade-voo-inss-documentos_03.jpg",
+    "posts/imagens/2027-01-09_stories-mito-ou-verdade-voo-inss-documentos_04.jpg"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2027-01-16_stories-mito-ou-verdade-retorno-recesso",
+  "data_publicacao": "2027-01-16",
+  "formato": "stories",
+  "tipo": "mito_verdade",
+  "area": "Mix da Semana",
+  "titulo": "Mito ou Verdade: INSS, aluguel e volta",
+  "quadros": [
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Cobrança indevida paga pode voltar em dobro?",
+      "texto": "O art. 42 do CDC prevê devolução em dobro quando não há engano justificável.",
+      "rodape": "Tema de segunda no feed &rarr;",
+      "tema": "dark"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2715; MITO",
+      "titulo": "O aluguel pode ser reajustado a cada 6 meses?",
+      "texto": "A regra legal permite reajuste apenas a cada 12 meses, pelo índice do contrato.",
+      "rodape": "Tema de quarta no feed &rarr;",
+      "tema": "cream"
+    },
+    {
+      "etiqueta": "MITO OU VERDADE?",
+      "badge_tipo": "&#x2713; VERDADE",
+      "titulo": "Os prazos voltam a correr em 21 de janeiro?",
+      "texto": "A suspensão do art. 220 do CPC termina em 20/01. Dia 21/01 tudo retoma normalmente.",
+      "rodape": "Faltam 5 dias para o retorno",
+      "tema": "burgundy"
+    },
+    {
+      "etiqueta": "RETORNO EM 21/01",
+      "badge_tipo": "",
+      "titulo": "Atividades normais voltam nesta quinta-feira.",
+      "texto": "Obrigado por acompanhar os conteúdos durante o recesso. Seguimos informando com clareza.",
+      "rodape": "@karolainemoreira.adv &bull; OAB/PR 125.692",
+      "tema": "dark"
+    }
+  ],
+  "fontes": [
+    "CDC, art. 42",
+    "Lei 8.245/1991",
+    "CPC, art. 220"
+  ],
+  "imagens": [
+    "posts/imagens/2027-01-16_stories-mito-ou-verdade-retorno-recesso_01.jpg",
+    "posts/imagens/2027-01-16_stories-mito-ou-verdade-retorno-recesso_02.jpg",
+    "posts/imagens/2027-01-16_stories-mito-ou-verdade-retorno-recesso_03.jpg",
+    "posts/imagens/2027-01-16_stories-mito-ou-verdade-retorno-recesso_04.jpg"
+  ]
+}

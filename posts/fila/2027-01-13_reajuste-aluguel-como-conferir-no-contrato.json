@@ -1,0 +1,46 @@
+{
+  "id": "2027-01-13_reajuste-aluguel-como-conferir-no-contrato",
+  "data_publicacao": "2027-01-13",
+  "formato": "carrossel",
+  "area": "Direito Imobiliário",
+  "titulo": "Reajuste de aluguel: confira o contrato",
+  "subtitulo": "Índice anual, periodicidade e como negociar sem surpresas",
+  "slides": [
+    {
+      "titulo": "O que a lei permite?",
+      "texto": "Pela Lei 8.245/1991, o reajuste anual deve seguir o índice previsto no contrato."
+    },
+    {
+      "titulo": "IPCA × IGP-M",
+      "texto": "Verifique qual índice consta na cláusula de reajuste e o acumulado de 12 meses."
+    },
+    {
+      "titulo": "Não pode reajustar duas vezes",
+      "texto": "Reajuste ocorre apenas a cada 12 meses, salvo acordo ou revisão legal."
+    },
+    {
+      "titulo": "3 passos ao receber o aviso",
+      "texto": "Leia a cláusula, confira o cálculo oficial e negocie por escrito se precisar."
+    }
+  ],
+  "chamada_final": "Você sabe qual índice corrige o seu contrato de aluguel?",
+  "legenda": "Todo início de ano muitos inquilinos e proprietários recebem avisos de reajuste do aluguel. Antes de aceitar ou contestar qualquer valor, o primeiro passo é reler o próprio contrato.\n\nPela Lei do Inquilinato (Lei 8.245/1991), a correção deve ser feita apenas a cada 12 meses e seguir estritamente o índice combinado entre as partes, como IPCA ou IGP-M. Aplicar um índice diferente sem acordo ou reajustar antes de completar um ano não encontra respaldo contratual.\n\nSe o índice do mês disparar acima da média, as partes também podem negociar amigavelmente um percentual alternativo, formalizando tudo por escrito.\n\nVocê sabe qual índice está no seu contrato? Conte nos comentários.\n\nDra. Karolaine Rosa Moreira | OAB/PR 125.692\nConteúdo informativo (Provimento 205/2021 do CFOAB).",
+  "hashtags": [
+    "#aluguel",
+    "#direitoimobiliario",
+    "#reajustedealuguel",
+    "#locacao",
+    "#cornelioprocopio"
+  ],
+  "fontes": [
+    "Lei 8.245/1991 (Lei do Inquilinato)"
+  ],
+  "imagens": [
+    "posts/imagens/2027-01-13_reajuste-aluguel-como-conferir-no-contrato_01.jpg",
+    "posts/imagens/2027-01-13_reajuste-aluguel-como-conferir-no-contrato_02.jpg",
+    "posts/imagens/2027-01-13_reajuste-aluguel-como-conferir-no-contrato_03.jpg",
+    "posts/imagens/2027-01-13_reajuste-aluguel-como-conferir-no-contrato_04.jpg",
+    "posts/imagens/2027-01-13_reajuste-aluguel-como-conferir-no-contrato_05.jpg",
+    "posts/imagens/2027-01-13_reajuste-aluguel-como-conferir-no-contrato_06.jpg"
+  ]
+}
